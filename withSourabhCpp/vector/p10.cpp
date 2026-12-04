@@ -12,7 +12,7 @@ int main()
 
     for(int i=0;i<10;i++)
     {
-        vec.push_back(rand()%200);   
+        vec.push_back(rand()%200) 
     }
 
     std::cout<<"print vector\n";
